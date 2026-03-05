@@ -1,4 +1,4 @@
-import app as st
+import streamlit as st
 import tempfile, os
 from ingest import read_document, read_document_by_pages
 from chunker import chunk_text
